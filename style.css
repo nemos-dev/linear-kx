@@ -47,3 +47,35 @@ body {
   color: #666;
   font-size: 14px;
 }
+
+.card {
+  position: relative;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+
+.card::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -18px;
+  transform: translateX(-50%);
+  width: 70%;
+  height: 24px;
+  background: #ff4d8d;
+  border-radius: 50%;
+  filter: blur(18px);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.card:hover::after {
+  opacity: 0.9;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
